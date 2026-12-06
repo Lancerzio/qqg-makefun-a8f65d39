@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 384 384">
+<defs>
+ <radialGradient id="room" cx="70%" cy="30%" r="90%"><stop stop-color="#426957"/><stop offset="1" stop-color="#142c39"/></radialGradient>
+ <linearGradient id="coat" x2=".4" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffedcc"/><stop offset="1" stop-color="#ddbd9c"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#fff4a5" stop-opacity=".8"/><stop offset=".28" stop-color="#e7c265" stop-opacity=".37"/><stop offset="1" stop-color="#e7c265" stop-opacity="0"/></radialGradient>
+ <linearGradient id="iris" x2="0" y2="1"><stop stop-color="#795d34"/><stop offset="1" stop-color="#d3a75b"/></linearGradient>
+ <pattern id="knit" width="13" height="10" patternUnits="userSpaceOnUse"><path d="M1 1l4 5 4-5" fill="none" stroke="#ebb198" stroke-opacity=".5" stroke-width="2"/></pattern>
+</defs>
+<path fill="url(#room)" d="M0 0h384v384H0z"/>
+<!-- Leaves drift out of focus in the garden beyond the sill. -->
+<g fill="#78916b" opacity=".19"><circle cx="51" cy="65" r="25"/><circle cx="19" cy="89" r="13"/><circle cx="355" cy="115" r="26"/><circle cx="333" cy="18" r="32"/><circle cx="132" cy="33" r="12"/></g>
+<path d="M0 10 Q54 24 80 0 M0 128 Q19 101 22 73 M346 152 Q355 88 384 63" fill="none" stroke="#1d3c3c" stroke-width="6"/>
+<circle cx="284" cy="69" r="75" fill="url(#light)"/>
+<g fill="#d4b397" stroke="#513e3b" stroke-linejoin="round" stroke-width="3.5">
+ <path fill="url(#coat)" d="M54 358Q55 307 96 275Q137 247 201 265Q252 260 283 306L304 361Z"/>
+ <path fill="#dd9568" d="M76 197Q54 153 62 94Q65 85 75 92Q108 107 138 145Z"/>
+ <path fill="#e9b09a" d="M76 169Q65 132 69 105Q91 119 115 148Z" stroke="none"/>
+ <path fill="#564f50" d="M214 145Q236 98 264 87Q270 85 271 95Q274 139 259 186Z"/>
+ <path fill="#c89789" d="M231 146Q246 115 262 102Q267 129 255 159Z" stroke="none"/>
+ <path fill="url(#coat)" d="M61 206Q57 169 93 146Q122 121 170 122Q223 119 252 147Q279 166 276 204L282 216L273 215L279 230L272 229Q270 267 222 288Q193 305 153 298Q109 297 81 274Q58 256 55 240L46 241L53 231L44 227L54 222Z"/>
+</g>
+<!-- Ginger hood, ash patch, and an irregular blaze between the eyes. -->
+<path d="M63 201Q61 169 95 147Q125 122 163 124C155 138 151 163 137 172Q126 179 124 192Q111 211 90 219Q69 226 55 221Z" fill="#d38d5b"/>
+<path d="M175 124Q222 120 251 150Q276 173 274 196Q255 179 245 178Q226 179 217 173Q196 165 193 147Z" fill="#635956"/>
+<g fill="#a35f45"><path d="M78 165q18-18 39-23q-9 13-28 24z"/><path d="M69 181q16-16 29-16q-8 10-24 17z"/></g>
+<!-- Wide, upward-looking eyes. -->
+<g stroke="#4b3938" stroke-width="3" fill="url(#iris)"><ellipse cx="114" cy="201" rx="25" ry="28"/><ellipse cx="211" cy="185" rx="25" ry="28"/></g>
+<g fill="#302e30"><ellipse cx="119" cy="196" rx="19" ry="23"/><ellipse cx="216" cy="180" rx="19" ry="23"/></g>
+<g fill="#fff8e4"><circle cx="124" cy="186" r="7"/><circle cx="221" cy="170" r="7"/><circle cx="110" cy="205" r="2.5"/><circle cx="207" cy="190" r="2.5"/></g>
+<path d="M125 238Q131 213 154 215Q177 198 193 221Q204 245 178 253Q142 267 125 238Z" fill="#fff0d9"/>
+<path d="M147 220Q154 216 163 218Q166 222 158 228Q154 230 147 222Z" fill="#b97973"/>
+<g fill="none" stroke="#76554b" stroke-width="1.8" stroke-linecap="round"><path d="M157 228q0 11-11 10m11-10q4 9 13 5"/><path d="M115 236q-29-5-57-1m60 8q-33 1-53 10m134-31q34-17 59-16m-59 22q31-11 57-8"/></g>
+<!-- Blanket slung over the sill. -->
+<path d="M0 339Q75 311 147 323T292 318Q347 306 384 314V384H0Z" fill="#a96354"/>
+<path d="M0 347Q76 320 149 332T294 327Q345 315 384 322V384H0Z" fill="url(#knit)"/>
+<path d="M0 341Q75 313 147 325T292 320Q347 308 384 316" fill="none" stroke="#d39476" stroke-width="7"/>
+<g stroke="#705448" stroke-width="2.5" stroke-linejoin="round"><path d="M73 329Q71 312 83 307Q100 300 111 311Q120 328 107 336Q97 343 87 339Q76 340 73 329Z" fill="#f3d8b6"/><path d="M88 337q-5-5-4-11m14 12q-5-5-4-12" fill="none"/></g>
+<!-- A raised mitten tracks a firefly. -->
+<path d="M236 297Q249 276 255 246L258 227Q259 217 267 218Q267 205 275 204Q283 204 284 214Q291 209 296 215Q302 223 297 232Q304 234 300 243Q290 260 281 278Q271 301 263 307" fill="url(#coat)" stroke="#604b44" stroke-width="3" stroke-linecap="round"/>
+<g fill="#d69b90"><ellipse cx="277" cy="236" rx="8" ry="7"/><ellipse cx="266" cy="226" rx="3.1" ry="4.5"/><ellipse cx="276" cy="216" rx="3.6" ry="5"/><ellipse cx="289" cy="221" rx="3.4" ry="4.7"/></g>
+<g transform="translate(282 71) rotate(27)"><ellipse cy="2" rx="4" ry="7" fill="#ffdf79"/><ellipse cx="-4" cy="-4" rx="4" ry="7" transform="rotate(-30 -4 -4)" fill="#e5e9c9"/><ellipse cx="4" cy="-5" rx="3" ry="7" transform="rotate(26 4 -5)" fill="#eff5d0"/><circle cy="-4" r="3" fill="#615340"/></g>
+</svg>
